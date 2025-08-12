@@ -1,0 +1,131 @@
+
+.checkout-container {
+    padding: 40px;
+    background: #f8f9fa;
+  }
+  
+  
+  .checkout-card {
+    margin-bottom: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  .checkout-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+
+  .checkout-item-title {
+    margin-bottom: 8px;
+    margin-left: 19px;
+    color: #333;
+  }
+
+  .checkout-item-title1{
+    margin-bottom: 0.5em;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.4;
+    /* margin-left: 7px; */
+  }
+  
+  
+  .checkout-item-text {
+    margin-bottom: 4px;
+    color: #555;
+    margin-left: 19px;
+  }
+  
+  h4:where(.css-dev-only-do-not-override-kghr11).ant-typography, div:where(.css-dev-only-do-not-override-kghr11).ant-typography-h4, div:where(.css-dev-only-do-not-override-kghr11).ant-typography-h4>textarea, :where(.css-dev-only-do-not-override-kghr11).ant-typography h4 {
+    margin-bottom: 0.5em;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+
+
+ 
+  .order-summary {
+    border: 1px solid #e8e8e8;
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  .order-summary-title {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+ 
+  .order-summary-row {
+    margin-bottom: 10px;
+  }
+  
+ 
+  .checkout-button {
+    background-color: #1890ff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 3px 30px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .checkout-button:hover {
+    background-color: #40a9ff;
+  }
+  
+  
+  @media (max-width: 1024px) {
+    .checkout-card {
+      padding: 20px 10px;
+    }
+  
+    .checkout-item-title {
+      font-size: 18px;
+    }
+  
+    .checkout-button {
+      font-size: 14px;
+      padding: 8px 20px;
+    }
+  }
+  
+
+  @media (max-width: 480px) {
+    .checkout-card {
+      padding: 15px 5px;
+    }
+  
+    .checkout-item-title {
+      font-size: 16px;
+    }
+  
+    .checkout-button {
+      font-size: 12px;
+      padding: 6px 15px;
+    }
+    h4:where(.css-dev-only-do-not-override-kghr11).ant-typography, div:where(.css-dev-only-do-not-override-kghr11).ant-typography-h4, div:where(.css-dev-only-do-not-override-kghr11).ant-typography-h4>textarea, :where(.css-dev-only-do-not-override-kghr11).ant-typography h4 {
+        margin-bottom: 0.5em;
+        color: rgba(0, 0, 0, 0.88);
+        font-weight: 600;
+        font-size: 20px;
+        margin-top: -3px;
+        line-height: 1.4;
+    }
+    
+  }
+  

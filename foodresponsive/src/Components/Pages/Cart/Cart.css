@@ -1,0 +1,113 @@
+/* Cart.css */
+.cart-container {
+    padding: 20px;
+    background-color: #f8f9fa;
+  }
+  
+  .cart-table {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+  .cart-summary {
+    border: 1px solid #f0f0f0;
+    padding: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart-total-title {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+    color: #333333;
+  }
+  
+  .cart-summary-row {
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .cart-summary-row:last-child {
+    margin-bottom: 0;
+  }
+  
+  .cart-summary-label {
+    font-size: 1rem;
+    color: #666666;
+  }
+  
+  .cart-summary-value {
+    font-size: 1rem;
+    text-align: right;
+    color: #333333;
+  }
+  
+  .cart-summary-total-label {
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+  
+  .cart-summary-total-value {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: right;
+  }
+  
+  .cart-checkout-button {
+    margin-top: 16px;
+    width: 100%;
+    background-color: #ff4d4f;
+    border-color: #ff4d4f;
+    color: #ffffff;
+  }
+  
+  .cart-checkout-button:hover {
+    background-color: #ff7875;
+    border-color: #ff7875;
+  }
+  
+  @media (max-width: 768px) {
+    .cart-container {
+      padding: 10px;
+    }
+  
+    .cart-summary {
+      margin-top: 20px;
+    }
+  }
+  
+  @media (max-width: 500px) {
+    .cart-container {
+      padding: 10px;
+    }
+  
+    .cart-summary {
+      margin-top: 20px;
+    }
+  
+    .cart-table .ant-table-content {
+      overflow-x: auto;
+    }
+  
+    .cart-summary-row {
+      display: block;
+    }
+  
+    .cart-summary-label,
+    .cart-summary-value,
+    .cart-summary-total-label,
+    .cart-summary-total-value {
+      display: block;
+      text-align: left;
+      margin-bottom: 5px;
+    }
+  
+    .cart-checkout-button {
+      margin-top: 10px;
+    }
+  }
+  

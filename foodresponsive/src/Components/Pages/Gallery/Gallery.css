@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Subrayada:wght@400;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.Vid-div {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 2%;
+}
+
+.Vid-div video {
+  width: 100%;
+  height: auto;
+}
+
+.overlayvideoText {
+  position: absolute;
+  color: white;
+  font-size: 4em;
+  font-family: "Montserrat", Sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  line-height: 1em;
+  letter-spacing: 17px;
+  top: 40%;
+  left: 12%;
+  z-index: 1;
+
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2%;
+  padding: 3%;
+  margin-top: 8%;
+  margin-bottom: 10%;
+}
+
+.ant-image .ant-image-mask {
+  position: absolute;
+  inset: 0;
+  width: 96%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.ant-image .ant-image-img {
+  width: 96%;
+  height: auto;
+  vertical-align: middle;
+}
+
+.gallery-col {
+  padding: 1%;
+  column-gap: 2%;
+}
+
+.gallery-image {
+  width: 80%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+@media (max-width: 500px) {
+    
+  .overlayvideoText {
+    align-items: center;
+    font-size: 1em;
+  
+  }
+}

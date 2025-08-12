@@ -1,0 +1,37 @@
+.container {
+    padding: 20px;
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    min-height: 83vh;
+  }
+  
+  .section {
+    padding: 20px;
+    /* background-color: #2c2c2c; */
+    border-radius: 8px;
+    margin-top: 25%;
+    width: 123%;
+  }
+  
+  .h2 {
+    color: #f0f0f0;
+  }
+  
+  .p {
+    color: #b0b0b0;
+    line-height: 1.6;
+  }
+  /* p:hover{
+    color: #db8517;
+  } */
+
+
+  @media screen and (max-width: 480px) {
+    .section {
+      /* left: 19%; */
+      /* font-size: small; */
+      width: 103%;
+      margin-top: -4%;
+      margin-left: -11%;
+    }
+  }
